@@ -115,6 +115,9 @@ Authors: Phuong T. Nguyen, Juri Di Rocco, Davide Di Ruscio, Lina Ochoa, Thomas D
   - [Stack Exchange](https://archive.org/details/stackexchange) - Anonymized dump of all user-contributed content on the Stack Exchange network.
   - [AwesomeList](https://github.com/lockys/Awesome.json), awesome lists data in json format.
   
+### AI-Assisted Code
+  - [Machine Labor Atlas](https://doi.org/10.5281/zenodo.25456607) - Dataset of 131 documented links from changes that credit AI to released code in 33 other open-source projects, with the source and usage lines recorded.
+
 ## Tools
   Tools that could be used in SE research
   
